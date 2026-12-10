@@ -72,13 +72,13 @@
     "canvas-confetti": "^1.9.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "hono": "^4.13.22",
-    "lucide-react": "^1.80.0",
+    "hono": "^4.13.23",
+    "lucide-react": "^1.86.0",
     "motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "recharts": "^3.11.1",
-    "tailwind-merge": "^3.7.1"
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@swc/core": "^1.16.22",
@@ -88,10 +88,10 @@
     "@types/react-dom": "^19.3.0",
     "dependency-cruiser": "^18.9.0",
     "esbuild": "^0.28.2",
-    "knip": "^6.48.0",
+    "knip": "^6.50.0",
     "tailwindcss": "^4.3.4",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   }
 }
